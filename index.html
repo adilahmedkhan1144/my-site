@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #2e8b57, #114b35);
+            color: #f3f3f3;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #111;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header p {
+            color: #cbd5e1;
+            margin: 8px 0 0;
+        }
+
+        nav {
+            text-align: center;
+            background-color: #1f1f1f;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #dcdcdc;
+            margin: 0 12px;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            transition: background 0.25s ease;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .container {
+            display: grid;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: rgba(0, 0, 0, 0.65);
+            padding: 24px;
+            margin-top: 0;
+            border-radius: 16px;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-top: 16px;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 18px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 720px) {
+            nav {
+                padding: 12px;
+            }
+
+            nav a {
+                margin: 6px 8px;
+                display: inline-block;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            .card img {
+                width: 120px;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+
+        .card h2 {
+            margin-top: 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 10px;
+        }
+
+        .card img {
+            display: block;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+        }
+
+        .card ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .card ul li {
+            margin-bottom: 10px;
+        }
+
+        .card form {
+            display: grid;
+            gap: 14px;
+            margin-top: 16px;
+        }
+
+        .card label {
+            font-weight: bold;
+            margin-bottom: 4px;
+        }
+
+        .card input,
+        .card textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.08);
+            color: #f3f3f3;
+            resize: vertical;
+            font-size: 1rem;
+        }
+
+        .card input:focus,
+        .card textarea:focus {
+            outline: none;
+            border-color: #00bcd4;
+            background: rgba(255, 255, 255, 0.14);
+        }
+
+        .message {
+            display: none;
+            margin-top: 18px;
+            padding: 16px;
+            background: rgba(0, 188, 212, 0.12);
+            border-radius: 10px;
+            color: #e0f7fa;
+        }
+
+        button {
+            background-color: #00bcd4;
+            color: #0f3b3e;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.2s ease, background 0.2s ease;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+        }
+
+        button:hover {
+            background-color: #0097a7;
+            transform: translateY(-1px);
+        }
+
+        footer {
+            text-align: center;
+            background-color: #111;
+            padding: 20px;
+            margin-top: 30px;
+            color: #cbd5e1;
+        }
+
+        .dark-mode {
+            background: #07110f;
+            color: #e8f6ff;
+        }
+
+        .dark-mode header,
+        .dark-mode nav,
+        .dark-mode footer {
+            background-color: #070b0b;
+        }
+
+        .dark-mode .card {
+            background-color: rgba(20, 20, 20, 0.9);
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <header>
+        <h1>Adil's Website</h1>
+        <p>Learning Web Development</p>
+    </header>
+
+    <nav>
+        <a href="#top">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="card" id="about">
+            <h2>About Me</h2>
+
+            <img src="https://via.placeholder.com/150"
+                 alt="Adil's profile picture"
+                 width="150">
+
+            <p>
+                Hello! My name is Adil and I am learning web development.
+                I enjoy building websites, practicing JavaScript, and exploring new ideas on GitHub.
+                This page is my first portfolio site where I share my progress and projects.
+            </p>
+
+            <button onclick="showMessage()">
+                Toggle Theme & Show Message
+            </button>
+            <div id="welcomeMessage" class="message"></div>
+        </div>
+
+        <div class="card">
+            <h2>What I’m Learning</h2>
+            <ul>
+                <li>HTML structure and semantic tags</li>
+                <li>Responsive CSS layouts</li>
+                <li>JavaScript interactive behavior</li>
+                <li>Version control with Git and GitHub</li>
+            </ul>
+        </div>
+
+        <div class="card" id="projects">
+            <h2>Featured Projects</h2>
+            <p>Here are two example projects I am working on as I learn:</p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>A responsive site that shows my skills, projects, and contact information.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Interactive Contact Form</h3>
+                    <p>A form with JavaScript confirmation, validation, and a smooth user experience.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>My Goals</h2>
+            <ul>
+                <li>Become a web developer</li>
+                <li>Build real websites for friends and small businesses</li>
+                <li>Learn JavaScript frameworks like React</li>
+                <li>Create useful projects and share them online</li>
+            </ul>
+        </div>
+
+        <div class="card" id="contact">
+            <h2>Contact Me</h2>
+            <p>If you want, send me a message and I will reply when I can.</p>
+            <form id="contactForm">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <div id="contactConfirmation" class="message"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Adil's Website</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            const message = document.getElementById('welcomeMessage');
+            const isDark = document.body.classList.toggle('dark-mode');
+
+            message.textContent = isDark
+                ? 'Dark mode is on! Thanks for visiting my website.'
+                : 'Light mode is back. Keep learning and building!';
+            message.style.display = 'block';
+        }
+
+        document.getElementById('contactForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const contactConfirmation = document.getElementById('contactConfirmation');
+            contactConfirmation.textContent = 'Thanks for your message, I will reply soon!';
+            contactConfirmation.style.display = 'block';
+
+            this.reset();
+            setTimeout(() => {
+                contactConfirmation.style.display = 'none';
+            }, 6000);
+        });
+    </script>
+
+</body>
+
+</html>
